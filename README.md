@@ -4,7 +4,6 @@
 # 🛰️ gitkeep_action
 [![Security Scan](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/security.yml/badge.svg)](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/security.yml)
 [![CI](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/ci.yml)
-
 **Enterprise Automation Toolkit, structurer un dépôt GitHub avant même l’arrivée du code.**
 
 [![Version](https://img.shields.io/badge/version-1.0.0-2563EB?style=for-the-badge)](https://github.com/teremuhamblin/gitkeep_action/releases)
@@ -31,6 +30,7 @@
 - [📄 Licence](#-licence)
 
 ## 🎯 Objectifs
+[![Validate Project Structure](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/validate_structure.yml/badge.svg)](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/validate_structure.yml)
 
 - 📁 Versionner des dossiers vides avec `.gitkeep`
 - 🏗️ Préparer la structure d’un projet avant le développement
