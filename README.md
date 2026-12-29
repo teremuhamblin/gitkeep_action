@@ -1,6 +1,8 @@
+###### README.md >> markdown 
 <div align="center">
 
 # 🛰️ gitkeep_action
+[![Security Scan](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/security.yml/badge.svg)](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/security.yml)
 [![CI](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/ci.yml)
 
 **Enterprise Automation Toolkit, structurer un dépôt GitHub avant même l’arrivée du code.**
