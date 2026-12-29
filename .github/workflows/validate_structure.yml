@@ -5,19 +5,23 @@ on:
     paths:
       - '**/.gitkeep'
       - '**/*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
+      - uses: actions/checkout@v7
       - name: Vérifier que les dossiers obligatoires existent
         run: |
-          required=(src logs data cache tmp docs tests)
+          required=(src data data/cache data/logs docs test assets)
           for d in "${required[@]}"; do
             if [ ! -d "$d" ]; then
               echo "::error::$d manquant"
               exit 1
             fi
           done
+          echo "Structure OK"

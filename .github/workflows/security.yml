@@ -1,10 +1,25 @@
 name: Security Scan
 
 on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
   schedule:
-    - cron: "0 3 * * 1" # Tous les lundis à 03:00
+    - cron: "0 3 * * 1"
   workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
 
 jobs:
   codeql:
-    uses: github/codeql-action/.github/workflows/codeql.yml@v3
+    name: CodeQL Python
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: python
+      - uses: github/codeql-action/analyze@v4

@@ -2,17 +2,32 @@ name: CI
 
 on:
   push:
+    branches: [main]
   pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  build:
+  tests:
+    name: Tests Python & structure
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Installer pytest
+        run: pip install pytest
+      - name: Tests
+        run: python -m pytest test/ -q
+      - name: Démarrage du toolkit
+        run: python -m src.main
       - name: Vérification structure
-        run: echo "Structure OK"
-
-      - name: Lint Markdown
-        uses: avto-dev/markdown-lint@v1
+        run: |
+          for d in src data data/cache data/logs docs test assets; do
+            [ -d "$d" ] || { echo "::error::$d manquant"; exit 1; }
+          done
+          echo "Structure OK"
