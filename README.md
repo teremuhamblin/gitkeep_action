@@ -1,13 +1,16 @@
 <div align="center">
 
 # 🛰️ gitkeep_action
+[![CI](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/ci.yml)
 
-**Enterprise Automation Toolkit — structurer un dépôt GitHub avant même l’arrivée du code.**
+**Enterprise Automation Toolkit, structurer un dépôt GitHub avant même l’arrivée du code.**
 
 [![Version](https://img.shields.io/badge/version-1.0.0-2563EB?style=for-the-badge)](https://github.com/teremuhamblin/gitkeep_action/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/gitkeep_action/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/gitkeep_action/actions/workflows/ci.yml)
+
+---
+
 [![Licence](https://img.shields.io/badge/licence-Apache--2.0-green?style=for-the-badge)](LICENSE)
-[![Langue](https://img.shields.io/badge/langue-Fran%C3%A7ais-0d1117?style=for-the-badge)](#)
+[![Langue](https://img.shields.io/badge/langue-Fran%C3%A7ais-green?style=for-the-badge)](#)
 
 > Un dépôt propre n’est pas une option. C’est une exigence opérationnelle.
 
