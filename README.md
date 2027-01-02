@@ -82,3 +82,10 @@ Voir [`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md) et le
 ## 📄 Licence
 
 [Apache-2.0](LICENSE)
+
+## 🧹 Nettoyage des `.gitkeep` obsolètes
+
+- Un `.gitkeep` n'a de raison d'être que dans un dossier vide : dès qu'un vrai fichier y est versionné, le supprimer dans la même PR.
+- Exclure du nettoyage les dossiers dont le contenu est généré et ignoré par Git, où le `.gitkeep` reste le seul fichier suivi.
+- Limiter le workflow d'écriture à `permissions: contents: write` sur le seul job qui commit, les autres jobs en lecture seule.
+- Faire échouer la validation si un `.gitkeep` coexiste avec d'autres fichiers suivis, pour que la structure reste auto-documentée.
